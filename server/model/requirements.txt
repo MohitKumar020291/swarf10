@@ -1,0 +1,7 @@
+fastapi
+llama_index-embeddings-huggingface
+uvicorn
+llama-index-core
+langchain_community
+qdrant-client
+python-multipart
