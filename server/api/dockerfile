@@ -1,0 +1,11 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY . .
+RUN pip install --upgrade pip
+RUN pip install -r requirements.txt
+
+# I will increase the "workers" when I will work on multiple servers - that is horizontal - we have to set the workers ourself
+# which is vertical scaling
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--reload"]
