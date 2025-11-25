@@ -1,0 +1,21 @@
+{
+  "name": "swarf",
+  "version": "1.0.0",
+  "description": "Cursor of India.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "Mohit Kumar",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "dotenv": "^17.2.2",
+    "electron": "^38.1.0",
+    "electron-store": "^11.0.0",
+    "monaco-editor": "^0.53.0",
+    "nodemon": "^3.1.10"
+  }
+}
