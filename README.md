@@ -21,7 +21,7 @@ A code search and querying system using embeddings (LlamaIndex + HuggingFace) an
 ### Server
 
 ```bash
-cd server
+cd server 
 pip install -r requirements.txt
 python main.py
 ```
